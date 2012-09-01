@@ -7,7 +7,7 @@ They only need to give your app permission once. You can request it like this:
 $clientID = 1234; // Your own client ID
 $redirectURI = 'http://example.com/callback.php'; // Your callback URI.
 
-require '../PutIO.php';
+require 'PutIO.php';
 
 $putio = new PutIO();
 $putio->oauth->requestPermission($clientID, $redirectURI);

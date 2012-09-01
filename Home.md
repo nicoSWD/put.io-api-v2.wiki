@@ -2,6 +2,8 @@ Welcome to the put.io API v2 Wrapper wiki!
 ==========================================
 This is a lightweight PHP wrapper for [put.io's OAuth API](https://api.put.io/v2/docs/) (version 2). It supports all features that their API provides, and it's very easy to use.
 
+If there's something you don't like, or something you think that can be improved, send me a pull request!
+
 **Here are some examples:**
 
 That's all it takes to get a list of your available files.

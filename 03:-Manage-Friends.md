@@ -58,7 +58,8 @@ Array
 
 **Send a friend request to someone:**
 <pre>
-$response = $putio->friends->sendRequest('nic0');
+$userName = 'nic0';
+$response = $putio->friends->sendRequest($userName);
 var_dump($pendingRequests);
 </pre>
 
@@ -68,7 +69,8 @@ bool(true)
 
 **Or deny someone's request:**
 <pre>
-$response = $putio->friends->denyRequest('nic0');
+$userName = 'nic0';
+$response = $putio->friends->denyRequest($userName);
 var_dump($response);
 </pre>
 

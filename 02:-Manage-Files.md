@@ -105,14 +105,14 @@ Array
     [file] => Array
         (
             [is_shared] => 
-            [name] => mindfvck.jpg
-            [screenshot] => https://put.io/screenshots/ZluWX2mWYFdjXYdhi2pjZpZeimlXV5NcZmVnkWBeYFxZkVxrY2ViZg.jpg
+            [name] => xxxxx.jpg
+            [screenshot] => https://put.io/screenshots/xxxxxx.jpg
             [created_at] => 2012-09-01T10:42:04
             [parent_id] => 0
             [is_mp4_available] => 
             [content_type] => image/jpeg
-            [icon] => https://put.io/thumbnails/ZluWX2mWYFdjXYdhi2pjZpZeimlXV5NcZmVnkWBeYFxZkVxrY2ViZg.jpg
-            [id] => 40926883
+            [icon] => https://put.io/thumbnails/xxxxxxx.jpg
+            [id] => 123456789
             [size] => 83909
         )
 

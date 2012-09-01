@@ -24,7 +24,7 @@ $putio->files->download($fileID, $saveAs);
 
 Uploading a file to your account is equally easy.
 <pre>
-$file = '/path/to/my/File.jpg';
+$file = 'path/to/my/File.jpg';
 $putio->files->upload($file);
 </pre>
 

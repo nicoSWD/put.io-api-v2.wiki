@@ -204,3 +204,18 @@ Array
 
 )
 </pre>
+
+**Delete file from your account:**
+<pre>
+$fileID = 123456789;
+$response = $putio->files->delete($fileID);
+var_dump($response);
+
+// Or delete multiple files at once:
+$fileIDs = array(123, 456, 789);
+$response = $putio->files->delete($fileIDs);
+</pre>
+
+<pre>
+bool(true)
+</pre>

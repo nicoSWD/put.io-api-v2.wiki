@@ -6,7 +6,8 @@ $putio = new PutIO($accessToken);
 
 **To get a list of files, you do this:**
 <pre>
-$files = $putio->files->listall();
+$parentID = 0; // Optional parent ID
+$files = $putio->files->listall($parentID);
 print_r($files);
 </pre>
 

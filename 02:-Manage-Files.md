@@ -94,7 +94,8 @@ int(1)
 **Upload a file to your account:**
 <pre>
 $file = 'file.jpg';
-$response = $putio->files->upload($file);
+$folderID = 0; // Optional target folder ID
+$response = $putio->files->upload($file, $folderID);
 
 print_r($response);
 </pre>
@@ -122,7 +123,9 @@ Array
 
 **Search for files in your account:**
 <pre>
-$files = $putio->files->search('my term');
+$query = 'my term';
+$page = 1; // Optional page number
+$files = $putio->files->search($query, $page);
 print_r($files);
 </pre>
 
@@ -166,7 +169,8 @@ Array
 
 **Create a new folder:**
 <pre>
-$response = $putio->files->makeDir('Test');
+$folderName = 'My dir';
+$response = $putio->files->makeDir($folderName);
 print_r($response);
 </pre>
 
@@ -268,7 +272,7 @@ bool(true)
 NOTE: The file will be added to the queue, and it may take a few minutes to be done.
 <pre>
 $fileID = 123456789;
-$response = $putio->files->convertToMP4($fileID, $newName);
+$response = $putio->files->convertToMP4($fileID);
 var_dump($response);
 </pre>
 
@@ -279,7 +283,7 @@ bool(true)
 **Get the status of a file in the conversation queue**
 <pre>
 $fileID = 40926917;
-$response = $putio->files->getMP4Status($fileID, $newName);
+$response = $putio->files->getMP4Status($fileID);
 print_r($response);
 </pre>
 

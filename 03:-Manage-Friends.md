@@ -78,3 +78,5 @@ bool(true)
 
 
 **NOTE**: Accepting friends is not supported by put.io, I suppose they did that on purpose.
+
+Now learn how to [manage Transfers](https://github.com/nicoSWD/put.io-API-v2-Wrapper/wiki/04:-Manage-Transfers).

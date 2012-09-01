@@ -76,6 +76,20 @@ var_dump($response);
 int(1)
 </pre>
 
+
+**Download the MP4 version of a file from your account:**
+<pre>
+$fileID = 1234;
+$saveAs = 'my-file.mp4';
+
+$response = $putio->files->downloadMP4($fileID, $saveAs);
+var_dump($response);
+</pre>
+
+<pre>
+int(1)
+</pre>
+
 **Upload a file to your account:**
 <pre>
 $file = 'file.jpg';
@@ -246,4 +260,36 @@ $response = $putio->files->move($fileIDs, $folderID);
 
 <pre>
 bool(true)
+</pre>
+
+**Convert a video file to MP4**
+
+NOTE: The file will be added to the queue, and it may take a few minutes to be done.
+<pre>
+$fileID = 123456789;
+$response = $putio->files->convertToMP4($fileID, $newName);
+var_dump($response);
+</pre>
+
+<pre>
+bool(true)
+</pre>
+
+**Get the status of a file in the conversation queue**
+<pre>
+$fileID = 40926917;
+$response = $putio->files->getMP4Status($fileID, $newName);
+print_r($response);
+</pre>
+
+<pre>
+Array
+(
+    [status] => OK
+    [mp4] => Array
+        (
+            [status] => IN_QUEUE
+        )
+
+)
 </pre>

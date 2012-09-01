@@ -219,3 +219,31 @@ $response = $putio->files->delete($fileIDs);
 <pre>
 bool(true)
 </pre>
+
+**Rename a file:**
+<pre>
+$fileID = 123456789;
+$newName = 'New name.jpg';
+$response = $putio->files->rename($fileID, $newName);
+var_dump($response);
+</pre>
+
+<pre>
+bool(true)
+</pre>
+
+**Move one or more files to another folder:**
+<pre>
+$fileID = 123456789;
+$folderID = 0; // 0 = root dir
+$response = $putio->files->move($fileID, $folderID);
+var_dump($response);
+
+// Or delete multiple files at once:
+$fileIDs = array(123, 456, 789);
+$response = $putio->files->move($fileIDs, $folderID);
+</pre>
+
+<pre>
+bool(true)
+</pre>

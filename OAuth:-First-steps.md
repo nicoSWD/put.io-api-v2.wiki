@@ -1,5 +1,5 @@
 The very first thing you need to do, is to register your app over at put.io
-You can do that here: https://put.io/v2/oauth2/register
+You can do that [here](https://put.io/v2/oauth2/register).
 
 Once your app is registered, users now can give it permission to access their data.
 They only need to give your app permission once. You can request it like this:

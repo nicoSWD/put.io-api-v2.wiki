@@ -1,0 +1,150 @@
+As always, initiate PutIO() with the user's access token:
+<pre>
+$accessToken = 'A000000Z'; 
+$putio = new PutIO($accessToken);
+</pre>
+
+**To get a list of files, you do this:**
+<pre>
+$files = $putio->files->listall();
+print_r($files);
+</pre>
+
+<pre>
+Array
+(
+    [files] => Array
+        (
+            [0] => Array
+                (
+                    [is_shared] => 
+                    [name] => Shared
+                    [screenshot] => 
+                    [created_at] => 2012-08-31T21:37:54
+                    [parent_id] => 0
+                    [is_mp4_available] => 
+                    [content_type] => application/x-directory
+                    [icon] => https://put.io/images/file_types/folder.png
+                    [id] => 123456789
+                    [size] => 0
+                )
+
+            [1] => Array
+                (
+                    [is_shared] => 
+                    [name] => File Name
+                    [screenshot] => 
+                    [created_at] => 2012-08-28T10:57:13
+                    [parent_id] => 0
+                    [is_mp4_available] => 
+                    [content_type] => application/x-directory
+                    [icon] => https://put.io/images/file_types/folder.png
+                    [id] => 123456789
+                    [size] => 81958547
+                )
+
+        )
+
+    [status] => OK
+    [parent] => Array
+        (
+            [is_shared] => 
+            [name] => Your Files
+            [screenshot] => 
+            [created_at] => 2012-08-22T09:22:38
+            [parent_id] => 
+            [is_mp4_available] => 
+            [content_type] => application/x-directory
+            [icon] => https://put.io/images/file_types/folder.png
+            [id] => 0
+            [size] => 871373109
+        )
+
+)
+</pre>
+
+**Download a file from your account:**
+<pre>
+$fileID = 1234;
+$saveAs = 'my-file.mp3';
+
+$response = $putio->files->download($fileID, $saveAs);
+var_dump($response);
+</pre>
+
+<pre>
+int(1)
+</pre>
+
+**Upload a file to your account:**
+<pre>
+$file = 'file.jpg';
+$response = $putio->files->upload($file);
+
+print_r($response);
+</pre>
+
+<pre>
+Array
+(
+    [status] => OK
+    [file] => Array
+        (
+            [is_shared] => 
+            [name] => mindfvck.jpg
+            [screenshot] => https://put.io/screenshots/ZluWX2mWYFdjXYdhi2pjZpZeimlXV5NcZmVnkWBeYFxZkVxrY2ViZg.jpg
+            [created_at] => 2012-09-01T10:42:04
+            [parent_id] => 0
+            [is_mp4_available] => 
+            [content_type] => image/jpeg
+            [icon] => https://put.io/thumbnails/ZluWX2mWYFdjXYdhi2pjZpZeimlXV5NcZmVnkWBeYFxZkVxrY2ViZg.jpg
+            [id] => 40926883
+            [size] => 83909
+        )
+
+)
+</pre>
+
+**Search for files in your account:**
+<pre>
+$files = $putio->files->search('my term');
+print_r($files);
+</pre>
+
+<pre>
+Array
+(
+    [files] => Array
+        (
+            [0] => Array
+                (
+                    [name] => My File 1.mp3
+                    [screenshot] => 
+                    [created_at] => 2012-08-31T20:28:58
+                    [parent_id] => 40894510
+                    [content_type] => audio/mpeg
+                    [owner] => nic0
+                    [icon] => https://put.io/images/file_types/audio.png
+                    [id] => 123456789
+                    [size] => 8304640
+                )
+
+            [1] => Array
+                (
+                    [name] => My File 2.mp3
+                    [screenshot] => 
+                    [created_at] => 2012-08-31T20:28:57
+                    [parent_id] => 40894489
+                    [content_type] => audio/mpeg
+                    [owner] => nic0
+                    [icon] => https://put.io/images/file_types/audio.png
+                    [id] => 123456789
+                    [size] => 8793168
+                )
+
+        )
+
+    [status] => OK
+    [next] => http://api.put.io/v2/files/search/my term/page/2
+)
+</pre>

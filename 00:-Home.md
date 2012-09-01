@@ -17,7 +17,7 @@ print_r($files);
 And this is as easy as downloading a file gets.
 <pre>
 $fileID = 1234;
-$saveAs = 'my-file.jpg';
+$saveAs = 'downloads/my-file.jpg';
 
 $putio->files->download($fileID, $saveAs);
 </pre>

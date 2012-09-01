@@ -111,7 +111,8 @@ Array
 
 **Get information about a transfer**
 <pre>
-$info = $putio->transfers->info(1234);
+$transferID = 1234;
+$info = $putio->transfers->info($transferID);
 print_r($info);
 </pre>
 

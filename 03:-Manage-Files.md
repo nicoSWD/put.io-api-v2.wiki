@@ -148,3 +148,59 @@ Array
     [next] => http://api.put.io/v2/files/search/my term/page/2
 )
 </pre>
+
+**Create a new folder:**
+<pre>
+$response = $putio->files->makeDir('Test');
+print_r($response);
+</pre>
+
+<pre>
+Array
+(
+    [status] => OK
+    [file] => Array
+        (
+            [is_shared] => 
+            [name] => Test
+            [screenshot] => 
+            [created_at] => 2012-09-01T10:48:49
+            [parent_id] => 0
+            [is_mp4_available] => 
+            [content_type] => application/x-directory
+            [icon] => https://put.io/images/file_types/folder.png
+            [id] => 123456789
+            [size] => 0
+        )
+
+)
+</pre>
+
+**Get information about a file or folder**
+<pre>
+$fileID = 1234;
+$response = $putio->files->info($fileID);
+
+print_r($response);
+</pre>
+
+<pre>
+Array
+(
+    [status] => OK
+    [file] => Array
+        (
+            [is_shared] => 
+            [name] => 01.Papel secante.mp3
+            [screenshot] => 
+            [created_at] => 2012-08-31T20:28:58
+            [parent_id] => 40894526
+            [is_mp4_available] => 
+            [content_type] => audio/mpeg
+            [icon] => https://put.io/images/file_types/audio.png
+            [id] => 40894527
+            [size] => 7135232
+        )
+
+)
+</pre>

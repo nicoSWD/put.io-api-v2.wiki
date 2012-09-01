@@ -1,1 +1,29 @@
-Welcome to the put.io-API-v2-Wrapper wiki!
+Welcome to the put.io API v2 Wrapper wiki!
+==========================================
+This is a lightweight PHP wrapper for [put.io's OAuth API](https://api.put.io/v2/docs/) (version 2). It supports all features that their API provides, and it's very easy to use.
+
+**Here are some examples:**
+
+That's all it takes to get a list of your available files.
+<pre>
+$putio = new PutIO($accessToken);
+$files = $putio->files->listall();
+
+print_r($files);
+</pre>
+
+And this is as easy as downloading a file gets.
+<pre>
+$fileID = 1234;
+$saveAs = 'my-file.jpg';
+
+$putio->files->download($fileID, $saveAs);
+</pre>
+
+Uploading a file to your account is equally easy.
+<pre>
+$file = '/path/to/my/File.jpg';
+$putio->files->upload($file);
+</pre>
+
+Take a look at the [pages](https://github.com/nicoSWD/put.io-API-v2-Wrapper/wiki/_pages) for more code examples.

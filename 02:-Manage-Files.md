@@ -299,4 +299,4 @@ Array
 )
 </pre>
 
-Head over to the [Friends manager](https://github.com/nicoSWD/put.io-API-v2-Wrapper/wiki/03:-Manage-Friends).
+Head over to the [Friends manager](https://github.com/nicoSWD/put.io-api-v2/wiki/03:-Manage-Friends).

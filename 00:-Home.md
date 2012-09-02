@@ -2,7 +2,7 @@ Welcome to the put.io API v2 Wrapper wiki!
 ==========================================
 This is a lightweight PHP wrapper for [put.io's OAuth API](https://api.put.io/v2/docs/) (version 2). It supports all features that their API provides, and it's very easy to use.
 
-If there's something you don't like, something that doesn't work, or something you simply think that can be improved, [send me a pull request](https://github.com/nicoSWD/put.io-API-v2-Wrapper/pull/new/master)!
+If there's something you don't like, something that doesn't work, or something you simply think that can be improved, [send me a pull request](https://github.com/nicoSWD/put.io-api-v2/pull/new/master)!
 
 **Here are some examples:**
 
@@ -35,4 +35,4 @@ $file = 'path/to/my/File.jpg';
 $putio->files->upload($file);
 </pre>
 
-Take a look at the [pages](https://github.com/nicoSWD/put.io-API-v2-Wrapper/wiki/_pages) for more code examples.
+Take a look at the [pages](https://github.com/nicoSWD/put.io-api-v2/wiki/_pages) for more code examples.

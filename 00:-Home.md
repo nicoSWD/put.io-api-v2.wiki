@@ -8,7 +8,7 @@ If there's something you don't like, or something you think that can be improved
 
 That's all it takes to get a list of your available files.
 <pre>
-$putio = new PutIO($accessToken);
+$putio = new PutIO\API($accessToken);
 $files = $putio->files->listall();
 
 print_r($files);

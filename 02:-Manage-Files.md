@@ -1,7 +1,7 @@
 As always, initiate PutIO() with the user's access token:
 <pre>
 $accessToken = 'A000000Z'; 
-$putio = new PutIO($accessToken);
+$putio = new PutIO\API($accessToken);
 </pre>
 
 **To get a list of files, you do this:**

@@ -10,7 +10,7 @@ Create a new instance:
 <pre>
 $putio = new PutIO\API($accessToken);
 // Or:
-$putio->new PutIO\API();
+$putio = new PutIO\API();
 $putio->oauth->setOAuthToken($accessToken);
 </pre>
 

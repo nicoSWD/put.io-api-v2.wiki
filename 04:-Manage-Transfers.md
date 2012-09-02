@@ -158,4 +158,4 @@ $response = $putio->transfers->cancel($transferIDs);
 bool(true)
 </pre>
 
-And finally, learn how to get information [about your account](https://github.com/nicoSWD/put.io-API-v2-Wrapper/wiki/05:-Manage-Account).
+And finally, learn how to get information [about your account](https://github.com/nicoSWD/put.io-api-v2/wiki/05:-Manage-Account).

@@ -6,9 +6,16 @@ If there's something you don't like, something that doesn't work, or something y
 
 **Here are some examples:**
 
-That's all it takes to get a list of your available files.
+Create a new instance:
 <pre>
 $putio = new PutIO\API($accessToken);
+// Or:
+$putio->new PutIO\API();
+$putio->oauth->setOAuthToken($accessToken);
+</pre>
+
+From now on, this is all it takes to get a list of your available files.
+<pre>
 $files = $putio->files->listall();
 
 print_r($files);

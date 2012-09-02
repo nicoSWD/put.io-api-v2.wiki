@@ -39,4 +39,4 @@ else
 Once you have the access token, you can save and keep it. It'll be enough for future API requests.
 Take a look at the other examples for further information.
 
-Now [take a look](https://github.com/nicoSWD/put.io-API-v2-Wrapper/wiki/02:-Manage-Files) at the file management.
+Now [take a look](https://github.com/nicoSWD/put.io-api-v2/wiki/02:-Manage-Files) at the file management.

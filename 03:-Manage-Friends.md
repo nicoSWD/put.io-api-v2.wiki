@@ -1,7 +1,7 @@
 Grab the user's access token from the database or wherever else you stored it.
 <pre>
 $accessToken = 'A000000Z'; 
-$putio = new PutIO($accessToken);
+$putio = new PutIO\API($accessToken);
 </pre>
 
 **Get a list of current friends:**

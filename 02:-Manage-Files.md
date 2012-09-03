@@ -282,7 +282,7 @@ bool(true)
 
 **Get the status of a file in the conversation queue**
 <pre>
-$fileID = 40926917;
+$fileID = 123456789;
 $response = $putio->files->getMP4Status($fileID);
 print_r($response);
 </pre>

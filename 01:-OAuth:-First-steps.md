@@ -1,8 +1,11 @@
 The very first thing you need to do, is to register your app over at put.io
 You can do that [here](https://put.io/v2/oauth2/register).
 
-Once your app is registered, users now can give it permission to access their data.
-They only need to give your app permission once. You can request it like this:
+Now you have two choices. If you want to let your own users access their own files through your app, then you'll need OAuth. For that, each user needs to be redirected to put.io and approve your app. If that's your case, you can skip the next paragraph and follow the steps below.
+
+But, if you only want to use the API for your own purposes, then you can skip all this OAuth stuff and head over to your [applications page](https://put.io/v2/oauth2/applications). You can obtain your access token from there, and initiate the class normally.
+
+For the OAuth authentication, follow the next steps. Users only need to give your app permission once. You can request it like this:
 <pre>
 $clientID = 1234; // Your own client ID
 $redirectURI = 'http://example.com/callback.php'; // Your callback URI.

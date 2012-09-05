@@ -7,33 +7,33 @@ If there's something you don't like, something that doesn't work, or something y
 **Here are some examples:**
 
 Create a new instance:
-<pre>
+```php
 require 'PutIO/Autoloader.php';
 $putio = new PutIO\API($accessToken);
 // Or:
 $putio = new PutIO\API();
 $putio->oauth->setOAuthToken($accessToken);
-</pre>
+```
 
 From now on, this is all it takes to get a list of your available files.
-<pre>
+```php
 $files = $putio->files->listall();
 
 print_r($files);
-</pre>
+```
 
 And this is as easy as downloading a file gets.
-<pre>
+```php
 $fileID = 1234;
 $saveAs = 'downloads/my-file.jpg';
 
 $putio->files->download($fileID, $saveAs);
-</pre>
+```
 
 Uploading a file to your account is equally easy.
-<pre>
+```php
 $file = 'path/to/my/File.jpg';
 $putio->files->upload($file);
-</pre>
+```
 
 Take a look at the [pages](https://github.com/nicoSWD/put.io-api-v2/wiki/_pages) for more code examples.

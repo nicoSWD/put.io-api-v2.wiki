@@ -1,4 +1,4 @@
-As always, initiate PutIO\API() with the user's access token:
+As always, initiate <code>PutIO\API()</code> with the user's access token:
 <pre>
 $accessToken = 'A000000Z'; 
 $putio = new PutIO\API($accessToken);

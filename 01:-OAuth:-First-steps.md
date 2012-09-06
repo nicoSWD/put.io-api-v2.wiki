@@ -6,7 +6,7 @@ Now you have two choices. If you want to let your own users access their own fil
 But, if you only want to use the API for your own purposes, then you can skip all this OAuth stuff and head over to your [applications page](https://put.io/v2/oauth2/applications). You can obtain your access token from there, and initiate the class normally.
 
 For the OAuth authentication, follow the next steps. Users only need to give your app permission once. You can request it like this:
-<pre>
+`
 $clientID = 1234; // Your own client ID
 $redirectURI = 'http://example.com/callback.php'; // Your callback URI.
 
@@ -14,7 +14,7 @@ require 'path/to/PutIO/Autoloader.php';
 
 $putio = new PutIO\API();
 $putio->oauth->requestPermission($clientID, $redirectURI);
-</pre>
+`
 
 The above code will redirect the user to put.io and request their permission to
 access their data. If they approve of your app, they will be redirected to the URL

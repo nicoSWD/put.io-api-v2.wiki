@@ -3,7 +3,9 @@ As always, initiate <code>PutIO\API()</code> with the user's access token:
 $accessToken = 'A000000Z'; 
 $putio = new PutIO\API($accessToken);
 ```
-
+`php
+$test = new foo();
+`
 **To get a list of files, you do this:**
 <pre>
 $parentID = 0; // Optional parent ID

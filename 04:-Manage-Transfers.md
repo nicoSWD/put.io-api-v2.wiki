@@ -1,8 +1,8 @@
 **Get a list of all current transfers**
-<pre>
+```
 $transfers = $putio->transfers->listall();
 print_r($transfers);
-</pre>
+```
 
 <pre>
 Array
@@ -66,7 +66,7 @@ Array
 </pre>
 
 **Add a new transfer (file or torrent)**
-<pre>
+```
 $url = 'http://example.com/file.rar';
 $folderID = 0; // Root
 $extract = true; // (Optional) Extract compressed file when done
@@ -74,7 +74,7 @@ $callbackUrl = 'http://example.com/downloadFinished.php'; // (Optional) put.io w
 
 $response = $putio->transfers->add($url, $folderID, $extract, $callbackUrl);
 print_r($response);
-</pre>
+```
 
 <pre>
 Array
@@ -106,11 +106,11 @@ Array
 </pre>
 
 **Get information about a transfer**
-<pre>
+```
 $transferID = 1234;
 $info = $putio->transfers->info($transferID);
 print_r($info);
-</pre>
+```
 
 <pre>
 Array
@@ -142,13 +142,13 @@ Array
 </pre>
 
 **Cancel a transfer**
-<pre>
+```
 $transferID = 1234;
 $response = $putio->transfers->cancel($transferID);
 // Or cancel multiple:
 $transferIDs = array(1234, 5678, 9012);
 $response = $putio->transfers->cancel($transferIDs);
-</pre>
+```
 
 <pre>
 bool(true)

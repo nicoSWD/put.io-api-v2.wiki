@@ -145,7 +145,9 @@ Array
 ```
 $transferID = 1234;
 $response = $putio->transfers->cancel($transferID);
+
 // Or cancel multiple:
+
 $transferIDs = array(1234, 5678, 9012);
 $response = $putio->transfers->cancel($transferIDs);
 ```

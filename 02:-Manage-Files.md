@@ -14,53 +14,33 @@ print_r($files);
 <pre>
 Array
 (
-    [files] => Array
-        (
-            [0] => Array
-                (
-                    [is_shared] => 
-                    [name] => Shared
-                    [screenshot] => 
-                    [created_at] => 2012-08-31T21:37:54
-                    [parent_id] => 0
-                    [is_mp4_available] => 
-                    [content_type] => application/x-directory
-                    [icon] => https://put.io/images/file_types/folder.png
-                    [id] => 123456789
-                    [size] => 0
-                )
-
-            [1] => Array
-                (
-                    [is_shared] => 
-                    [name] => File Name
-                    [screenshot] => 
-                    [created_at] => 2012-08-28T10:57:13
-                    [parent_id] => 0
-                    [is_mp4_available] => 
-                    [content_type] => application/x-directory
-                    [icon] => https://put.io/images/file_types/folder.png
-                    [id] => 123456789
-                    [size] => 81958547
-                )
-
-        )
-
-    [status] => OK
-    [parent] => Array
+    [0] => Array
         (
             [is_shared] => 
-            [name] => Your Files
-            [screenshot] => 
-            [created_at] => 2012-08-22T09:22:38
-            [parent_id] => 
+            [name] => My file 1.jpg
+            [screenshot] => https://put.io/screenshots/xxxxx.jpg
+            [created_at] => 2012-09-06T09:28:29
+            [parent_id] => 0
             [is_mp4_available] => 
-            [content_type] => application/x-directory
-            [icon] => https://put.io/images/file_types/folder.png
-            [id] => 0
-            [size] => 871373109
+            [content_type] => image/jpeg
+            [icon] => https://put.io/thumbnails/xxxxx.jpg
+            [id] => 123456789
+            [size] => 138765
         )
 
+    [1] => Array
+        (
+            [is_shared] => 
+            [name] => My File 2.jpg
+            [screenshot] => https://put.io/screenshots/xxxxx.jpg
+            [created_at] => 2012-09-06T08:41:07
+            [parent_id] => 0
+            [is_mp4_available] => 
+            [content_type] => image/jpeg
+            [icon] => https://put.io/thumbnails/xxxxx.jpg
+            [id] => 123456789
+            [size] => 35848
+        )
 )
 </pre>
 
@@ -103,21 +83,16 @@ print_r($response);
 <pre>
 Array
 (
-    [status] => OK
-    [file] => Array
-        (
-            [is_shared] => 
-            [name] => xxxxx.jpg
-            [screenshot] => https://put.io/screenshots/xxxxxx.jpg
-            [created_at] => 2012-09-01T10:42:04
-            [parent_id] => 0
-            [is_mp4_available] => 
-            [content_type] => image/jpeg
-            [icon] => https://put.io/thumbnails/xxxxxxx.jpg
-            [id] => 123456789
-            [size] => 83909
-        )
-
+    [is_shared] => 
+    [name] => xxxxx.jpg
+    [screenshot] => https://put.io/screenshots/xxxxxx.jpg
+    [created_at] => 2012-09-01T10:42:04
+    [parent_id] => 0
+    [is_mp4_available] => 
+    [content_type] => image/jpeg
+    [icon] => https://put.io/thumbnails/xxxxxxx.jpg
+    [id] => 123456789
+    [size] => 83909
 )
 </pre>
 
@@ -177,21 +152,16 @@ print_r($response);
 <pre>
 Array
 (
-    [status] => OK
-    [file] => Array
-        (
-            [is_shared] => 
-            [name] => Test
-            [screenshot] => 
-            [created_at] => 2012-09-01T10:48:49
-            [parent_id] => 0
-            [is_mp4_available] => 
-            [content_type] => application/x-directory
-            [icon] => https://put.io/images/file_types/folder.png
-            [id] => 123456789
-            [size] => 0
-        )
-
+    [is_shared] => 
+    [name] => Test
+    [screenshot] => 
+    [created_at] => 2012-09-01T10:48:49
+    [parent_id] => 0
+    [is_mp4_available] => 
+    [content_type] => application/x-directory
+    [icon] => https://put.io/images/file_types/folder.png
+    [id] => 123456789
+    [size] => 0
 )
 </pre>
 
@@ -206,21 +176,16 @@ print_r($response);
 <pre>
 Array
 (
-    [status] => OK
-    [file] => Array
-        (
-            [is_shared] => 
-            [name] => 01.Papel secante.mp3
-            [screenshot] => 
-            [created_at] => 2012-08-31T20:28:58
-            [parent_id] => 40894526
-            [is_mp4_available] => 
-            [content_type] => audio/mpeg
-            [icon] => https://put.io/images/file_types/audio.png
-            [id] => 40894527
-            [size] => 7135232
-        )
-
+    [is_shared] => 
+    [name] => 01.Papel secante.mp3
+    [screenshot] => 
+    [created_at] => 2012-08-31T20:28:58
+    [parent_id] => 40894526
+    [is_mp4_available] => 
+    [content_type] => audio/mpeg
+    [icon] => https://put.io/images/file_types/audio.png
+    [id] => 40894527
+    [size] => 7135232
 )
 </pre>
 
@@ -290,12 +255,7 @@ print_r($response);
 <pre>
 Array
 (
-    [status] => OK
-    [mp4] => Array
-        (
-            [status] => IN_QUEUE
-        )
-
+    [status] => IN_QUEUE
 )
 </pre>
 

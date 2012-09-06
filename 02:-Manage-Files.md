@@ -177,7 +177,7 @@ print_r($response);
 Array
 (
     [is_shared] => 
-    [name] => 01.Papel secante.mp3
+    [name] => My file.mp3
     [screenshot] => 
     [created_at] => 2012-08-31T20:28:58
     [parent_id] => 40894526

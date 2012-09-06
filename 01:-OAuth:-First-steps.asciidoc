@@ -7,6 +7,7 @@ But, if you only want to use the API for your own purposes, then you can skip al
 
 For the OAuth authentication, follow the next steps. Users only need to give your app permission once. You can request it like this:
 ```php
+
 $clientID = 1234; // Your own client ID
 $redirectURI = 'http://example.com/callback.php'; // Your callback URI.
 

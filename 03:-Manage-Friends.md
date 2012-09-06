@@ -13,29 +13,23 @@ print_r($friends);
 <pre>
 Array
 (
-    [status] => OK
-    [friends] => Array
-        (
-            [0] => Array
-                (
-                    [avatar_url] => https://secure.gravatar.com/avatar/xxxx.jpg?s=50
-                    [name] => Friend 1
-                )
+    [0] => Array
+    (
+        [avatar_url] => https://secure.gravatar.com/avatar/xxxx.jpg?s=50
+        [name] => Friend 1
+    )
 
-            [1] => Array
-                (
-                    [avatar_url] => https://secure.gravatar.com/avatar/xxxx.jpg?s=50
-                    [name] => Friend 2
-                )
+    [1] => Array
+    (
+        [avatar_url] => https://secure.gravatar.com/avatar/xxxx.jpg?s=50
+        [name] => Friend 2
+    )
 
-            [2] => Array
-                (
-                    [avatar_url] => https://secure.gravatar.com/avatar/xxxx.jpg?s=50
-                    [name] => Friend 3
-                )
-
-        )
-
+    [2] => Array
+    (
+        [avatar_url] => https://secure.gravatar.com/avatar/xxxx.jpg?s=50
+        [name] => Friend 3
+    )
 )
 </pre>
 
@@ -48,11 +42,6 @@ print_r($pendingRequests);
 <pre>
 Array
 (
-    [status] => OK
-    [friends] => Array
-        (
-        )
-
 )
 </pre>
 

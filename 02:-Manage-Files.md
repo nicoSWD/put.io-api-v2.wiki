@@ -1,8 +1,8 @@
 As always, initiate <code>PutIO\API()</code> with the user's access token:
-<pre>
+```php
 $accessToken = 'A000000Z'; 
 $putio = new PutIO\API($accessToken);
-</pre>
+```
 
 **To get a list of files, you do this:**
 <pre>

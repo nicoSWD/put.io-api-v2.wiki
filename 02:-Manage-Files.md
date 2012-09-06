@@ -153,7 +153,7 @@ print_r($response);
 Array
 (
     [is_shared] => 
-    [name] => Test
+    [name] => My dir
     [screenshot] => 
     [created_at] => 2012-09-01T10:48:49
     [parent_id] => 0

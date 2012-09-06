@@ -21,7 +21,7 @@ access their data. If they approve of your app, they will be redirected to the U
 you specified while registering your app. In my example case, it's 'callback.php'
 
 In callback.php, you have to verify the code by doing something similar to this:
-<pre>
+```
 $clientID = 1234; // Your own client ID
 $clientSecret = 'xxxxxxxxxxxxxx';
 $redirectURI = 'http://example.com/callback.php'; // Your callback URI.
@@ -38,7 +38,7 @@ else
 {
     // Something failed. Try again?
 }
-</pre>
+```
 Once you have the access token, you can save and keep it. It'll be enough for future API requests.
 Take a look at the other examples for further information.
 

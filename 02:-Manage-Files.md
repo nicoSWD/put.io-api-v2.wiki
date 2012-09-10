@@ -46,6 +46,9 @@ Array
 
 **Download a file from your account:**
 ```
+Extend your execution time if required.
+set_time_limit(0);
+
 $fileID = 1234;
 $saveAs = 'my-file.mp3';
 
@@ -60,6 +63,9 @@ int(1)
 
 **Download the MP4 version of a file from your account:**
 ```
+Extend your execution time if required.
+set_time_limit(0);
+
 $fileID = 1234;
 $saveAs = 'my-file.mp4';
 
@@ -73,6 +79,9 @@ int(1)
 
 **Upload a file to your account:**
 ```
+Extend your execution time if required.
+set_time_limit(0);
+
 $file = 'file.jpg';
 $folderID = 0; // Optional target folder ID
 $response = $putio->files->upload($file, $folderID);

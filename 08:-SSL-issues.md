@@ -1,6 +1,6 @@
 If you have cURL installed, but without SSL support, you can disable SSL peer/host verification by adding this line:
 
-``php
+``
 $putio->SSLVerifyPeer = false;
 ``
 

@@ -6,7 +6,8 @@ Now you have two choices. If you want to let your own users access their own fil
 But, if you only want to use the API for your own purposes, then you can skip all this OAuth stuff and head over to your [applications page](https://put.io/v2/oauth2/applications). You can obtain your access token from there, and initiate the class normally.
 
 For the OAuth authentication, follow the next steps. Users only need to give your app permission once. You can request it like this:
-```
+```php
+<?php
 $clientID = 1234; // Your own client ID
 $redirectURI = 'http://example.com/callback.php'; // Your callback URI.
 
@@ -14,7 +15,7 @@ require 'path/to/PutIO/Autoloader.php';
 
 $putio = new PutIO\API();
 $putio->oauth->requestPermission($clientID, $redirectURI);
-
+?>
 ```
 
 The above code will redirect the user to put.io and request their permission to
@@ -22,7 +23,8 @@ access their data. If they approve of your app, they will be redirected to the U
 you specified while registering your app. In my example case, it's 'callback.php'
 
 In callback.php, you have to verify the code by doing something similar to this:
-```
+```php
+<?php
 $clientID = 1234; // Your own client ID
 $clientSecret = 'xxxxxxxxxxxxxx';
 $redirectURI = 'http://example.com/callback.php'; // Your callback URI.
@@ -39,6 +41,8 @@ else
 {
     // Something failed. Try again?
 }
+
+?>
 ```
 Once you have the access token, you can save and keep it. It'll be enough for future API requests.
 Take a look at the other examples for further information.

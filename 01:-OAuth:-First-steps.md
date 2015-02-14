@@ -15,7 +15,6 @@ $redirectURI = 'http://example.com/callback.php'; // Your callback URI.
 $putio = new PutIO\API();
 $putio->oauth->requestPermission($clientID, $redirectURI);
 
-?>
 ```
 
 The above code will redirect the user to put.io and request their permission to
@@ -39,7 +38,6 @@ if ($accessToken = $putio->oauth->verifyCode($clientID, $clientSecret, $redirect
     // Something failed. Try again?
 }
 
-?>
 ```
 Once you have the access token, you can save and keep it. It'll be enough for future API requests.
 Take a look at the other examples for further information.

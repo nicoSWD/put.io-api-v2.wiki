@@ -1,11 +1,13 @@
 Grab the user's access token from the database or wherever else you stored it.
-```
+``` php
+<?php
+
 $accessToken = 'A000000Z'; 
 $putio = new PutIO\API($accessToken);
 ```
 
 **Get a list of current friends:**
-```
+``` php
 $friends = $putio->friends->listall();
 print_r($friends);
 ```
@@ -34,7 +36,7 @@ Array
 </pre>
 
 **Or a list of pending requests:**
-```
+``` php
 $pendingRequests = $putio->friends->pendingRequests();
 print_r($pendingRequests);
 ```
@@ -46,7 +48,7 @@ Array
 </pre>
 
 **Send a friend request to someone:**
-```
+``` php
 $userName = 'nic0';
 $response = $putio->friends->sendRequest($userName);
 var_dump($pendingRequests);
@@ -57,7 +59,7 @@ bool(true)
 </pre>
 
 **Or deny someone's request:**
-```
+``` php
 $userName = 'nic0';
 $response = $putio->friends->denyRequest($userName);
 var_dump($response);
@@ -66,8 +68,5 @@ var_dump($response);
 <pre>
 bool(true)
 </pre>
-
-
-**NOTE**: Accepting friends is not supported by put.io, I suppose they did that on purpose.
 
 Now learn how to [manage Transfers](https://github.com/nicoSWD/put.io-api-v2/wiki/04:-Manage-Transfers).

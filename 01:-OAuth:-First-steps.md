@@ -12,8 +12,6 @@ For the OAuth authentication, follow the next steps. Users only need to give you
 $clientID = 1234; // Your own client ID
 $redirectURI = 'http://example.com/callback.php'; // Your callback URI.
 
-require 'path/to/PutIO/Autoloader.php';
-
 $putio = new PutIO\API();
 $putio->oauth->requestPermission($clientID, $redirectURI);
 

@@ -3,7 +3,7 @@ As always, initiate <code>PutIO\API()</code> with the user's access token:
 <?php
 $accessToken = 'A000000Z'; 
 $putio = new PutIO\API($accessToken);
-?>
+
 ```
 
 **To get a list of files, you do this:**
@@ -12,7 +12,7 @@ $putio = new PutIO\API($accessToken);
 $parentID = 0; // Optional parent ID
 $files = $putio->files->listall($parentID);
 print_r($files);
-?>
+
 ```
 
 <pre>
@@ -59,7 +59,7 @@ $saveAs = 'my-file.mp3';
 
 $response = $putio->files->download($fileID, $saveAs);
 var_dump($response);
-?>
+
 ```
 
 <pre>
@@ -78,7 +78,7 @@ $saveAs = 'my-file.mp4';
 
 $response = $putio->files->downloadMP4($fileID, $saveAs);
 var_dump($response);
-?>
+
 ```
 
 <pre>
@@ -96,7 +96,7 @@ $folderID = 0; // Optional target folder ID
 $response = $putio->files->upload($file, $folderID);
 
 print_r($response);
-?>
+
 ```
 
 <pre>
@@ -169,7 +169,7 @@ Array
 $folderName = 'My dir';
 $response = $putio->files->makeDir($folderName);
 print_r($response);
-?>
+
 ```
 
 <pre>
@@ -195,7 +195,7 @@ $fileID = 1234;
 $response = $putio->files->info($fileID);
 
 print_r($response);
-?>
+
 ```
 
 <pre>
@@ -224,7 +224,7 @@ var_dump($response);
 // Or delete multiple files at once:
 $fileIDs = array(123, 456, 789);
 $response = $putio->files->delete($fileIDs);
-?>
+
 ```
 
 <pre>
@@ -238,7 +238,7 @@ $fileID = 123456789;
 $newName = 'New name.jpg';
 $response = $putio->files->rename($fileID, $newName);
 var_dump($response);
-?>
+
 ```
 
 <pre>
@@ -256,7 +256,7 @@ var_dump($response);
 // Or delete multiple files at once:
 $fileIDs = array(123, 456, 789);
 $response = $putio->files->move($fileIDs, $folderID);
-?>
+
 ```
 
 <pre>
@@ -271,7 +271,7 @@ NOTE: The file will be added to the queue, and it may take a few minutes to be d
 $fileID = 123456789;
 $response = $putio->files->convertToMP4($fileID);
 var_dump($response);
-?>
+
 ```
 
 <pre>
@@ -284,7 +284,7 @@ bool(true)
 $fileID = 123456789;
 $response = $putio->files->getMP4Status($fileID);
 print_r($response);
-?>
+
 ```
 
 <pre>

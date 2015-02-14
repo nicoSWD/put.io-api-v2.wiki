@@ -8,7 +8,6 @@ If there's something you don't like, something that doesn't work, or something y
 
 Create a new instance:
 ```php
-require 'PutIO/Autoloader.php';
 $putio = new PutIO\API($accessToken);
 // Or:
 $putio = new PutIO\API();
